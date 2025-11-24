@@ -1,0 +1,29 @@
+# --- Python & Backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+instance/
+.pytest_cache/
+
+# --- Frontend (React/Node) ---
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# --- Logs & Databases ---
+*.log
+logs/
+*.sqlite3
+
+# --- OS & IDE Files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Assignment Specific ---
+# (Uncomment the line below if you WANT to upload your logs to GitHub)
+ !logs/
